@@ -11,7 +11,7 @@ document
 .addEventListener("click",copyTable);
 
 const DATETIME_REGEX = /\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}/;
-const STATE_REGEX = /^(WAIT|ANSWERED|OPEN|CLOSED)$/i;
+const STATE_REGEX = /^(WAIT|ANSWERED|COMPLAIN|CLOSED)$/i;
 
 let ticketData = [];
 
@@ -31,7 +31,7 @@ const waitCount = document.getElementById("waitCount");
 
 const answeredCount = document.getElementById("answeredCount");
 
-const openCount = document.getElementById("openCount");
+const complainCount = document.getElementById("complainCount");
 
 const closedCount = document.getElementById("closedCount");
 
@@ -366,8 +366,8 @@ function updateStatistic(data){
     answeredCount.textContent=
         data.filter(x=>x.state==="ANSWERED").length;
 
-    openCount.textContent=
-        data.filter(x=>x.state==="OPEN").length;
+    complainCount.textContent =
+        data.filter(x => x.state === "COMPLAIN").length;
 
     closedCount.textContent=
         data.filter(x=>x.state==="CLOSED").length;
