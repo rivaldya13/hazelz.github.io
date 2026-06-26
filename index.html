@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Ticket Point Blank Converter</h1>
+
+        <div class="card">
+
+            <h3>Paste Ticket</h3>
+
+            <textarea id="inputData"
+                placeholder="Paste hasil copy dari Firefox atau Chrome di sini..."></textarea>
+
+            <div class="button-group">
+
+                <button id="btnPaste">
+                    Paste Clipboard
+                </button>
+
+                <button id="btnConvert">
+                    Convert
+                </button>
+
+                <button id="btnClear">
+                    Clear
+                </button>
+
+                <button id="btnCopy">
+                    Copy Table
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Statistic</h3>
+
+            <div class="statistic">
+
+                <div class="stat-box">
+                    <span>Total</span>
+                    <strong id="totalTicket">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>WAIT</span>
+                    <strong id="waitCount">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>ANSWERED</span>
+                    <strong id="answeredCount">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>OPEN</span>
+                    <strong id="openCount">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>CLOSED</span>
+                    <strong id="closedCount">0</strong>
+                </div>
+
+            </div>
+
+            <hr><br>
+
+            <h3>Category</h3>
+
+            <div id="categoryStatistic"></div>
+
+            <hr><br>
+
+            <h3>Sub Category</h3>
+
+            <div id="subCategoryStatistic"></div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="toolbar">
+
+                <input
+                    type="text"
+                    id="txtSearch"
+                    placeholder="Cari Ticket / ID / Category / Title">
+
+                <select id="stateFilter">
+
+                    <option value="">
+                        Semua Status
+                    </option>
+
+                    <option value="WAIT">
+                        WAIT
+                    </option>
+
+                    <option value="ANSWERED">
+                        ANSWERED
+                    </option>
+
+                    <option value="OPEN">
+                        OPEN
+                    </option>
+
+                    <option value="CLOSED">
+                        CLOSED
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <table id="resultTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>No Ticket</th>
+
+                        <th>ID</th>
+
+                        <th>Category</th>
+
+                        <th>Sub Category</th>
+
+                        <th>State</th>
+
+                        <th>Title</th>
+
+                        <th>Create Date</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
